@@ -1,7 +1,7 @@
 // Cloudflare Workers static assets: serves the Vite build in ./dist.
 // Unknown paths (client routes such as /links) fall back to index.html.
 {
-  "name": "filippospazzali",
+  "name": "digital-portfolio-filippo-spazzali",
   "compatibility_date": "2026-12-12",
   "assets": {
     "directory": "./dist/",
