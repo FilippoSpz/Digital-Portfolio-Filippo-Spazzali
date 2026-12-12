@@ -2,7 +2,7 @@
 
 Personal portfolio of Filippo Spazzali. Bilingual (Italian and English), with a space theme.
 
-Live: https://filippospz.netlify.app/
+Live: https://filippospazzali.com/
 
 ## Stack
 
@@ -47,7 +47,7 @@ npm run typecheck
 
 ## Deployment
 
-Netlify, built from this repository on every push. HTTPS is handled by Netlify.
+Cloudflare Workers (static assets), built by Workers Builds on every push to main. The old filippospz.netlify.app redirects here (netlify.toml).
 
 ## Contact
 

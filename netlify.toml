@@ -1,0 +1,6 @@
+# The site moved to Cloudflare. Netlify only sends every old link to the same path there.
+[[redirects]]
+  from = "/*"
+  to = "https://filippospazzali.com/:splat"
+  status = 301
+  force = true
